@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Tech Notes</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container site-container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mainNav">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="index.html">Tech Notes</a>
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li class="active"><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container site-container page-wrap">
+    <h2 class="section-title">Send Feedback</h2>
+
+    <div class="alert alert-info">
+      Use this form to send suggestions about my Tech Notes site or request a simple student-level website.
+    </div>
+
+    <form>
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input id="fullName" type="text" class="form-control" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" class="form-control" placeholder="example@gmail.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="contactNum">Contact Number</label>
+        <input id="contactNum" type="number" class="form-control" placeholder="09XXXXXXXXX">
+      </div>
+
+      <div class="form-group">
+        <label for="datePref">Preferred Date</label>
+        <input id="datePref" type="date" class="form-control" required>
+      </div>
+
+      <div class="form-group">
+        <label for="topic">Topic</label>
+        <select id="topic" class="form-control" required>
+          <option value="">Select one</option>
+          <option value="feedback">Website Feedback</option>
+          <option value="collab">Collaboration</option>
+          <option value="request">Website Request</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary custom-btn">Submit</button>
+      <a href="index.html" class="btn btn-default">Back to Home</a>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container site-container text-center">
+      <small>© 2026 • Tech Notes Portfolio • Mary Grace A. Pagon</small>
+    </div>
+  </footer>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+</html>

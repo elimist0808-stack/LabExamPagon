@@ -1,0 +1,116 @@
+body {
+  background: linear-gradient(to bottom, #f4f6f9, #e9eef4);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  color: #2f2f2f;
+  padding-top: 70px; 
+}
+
+.site-container {
+  max-width: 980px;
+}
+
+.section-title {
+  color: #0d1b2a;
+  font-weight: 700;
+  margin-top: 10px;
+  margin-bottom: 14px;
+}
+
+.mini-title {
+  color: #0d1b2a;
+  font-weight: 700;
+  margin: 10px 0 8px;
+}
+
+.hero {
+  padding: 30px 0 20px;
+}
+
+.hero-card {
+  background: #0d1b2a;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 26px;
+  box-shadow: 0 12px 22px rgba(0,0,0,0.12);
+}
+
+.hero-title {
+  margin-top: 0;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.hero-subtitle,
+.hero-text {
+  color: rgba(255,255,255,0.90);
+}
+
+.navbar-inverse .navbar-nav > li > a:hover {
+  background-color: #1b263b;
+}
+
+.page-wrap {
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+
+.profile-pic {
+  margin-bottom: 12px;
+}
+
+.table-schedule th {
+  background: #0d1b2a;
+  color: #fff;
+}
+
+.panel {
+  border-radius: 8px;
+}
+
+.panel .panel-heading {
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.form-control:focus {
+  border-color: #0d1b2a;
+  box-shadow: none;
+}
+
+.custom-btn {
+  background-color: #0d1b2a;
+  border-color: #0d1b2a;
+}
+
+.custom-btn:hover {
+  background-color: #1b263b;
+  border-color: #1b263b;
+}
+
+.audio-player {
+  width: 100%;
+}
+
+.note-spacer {
+  margin-top: 10px;
+}
+
+.footer {
+  background: #0d1b2a;
+  color: #fff;
+  padding: 18px 0;
+  margin-top: 30px;
+}
+
+.progress {
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  background-color: #0d3b66;  
+  font-weight: bold;
+  line-height: 20px;
+}
